@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="5092f458-8a00-4a05-8b09-49cbb1c945f1" name="CVN">
+        <fileTransfer rootFolder="/root/data/kankan/CVN" accessType="SFTP" host="10.193.127.224" port="22" sshConfigId="15a88761-b613-415e-aaee-b1ed9f77bf28" sshConfig="kankan@10.193.127.224:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

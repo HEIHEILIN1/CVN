@@ -1,0 +1,126 @@
+2025-12-09 15:47: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-09 15:47: memory_usage: (0.0, 0.0)
+2025-12-09 15:47: Train: (7589, 12, 32, 1), (7589, 12, 32, 1)
+2025-12-09 15:47: Val: (2530, 12, 32, 1), (2530, 12, 32, 1)
+2025-12-09 15:47: Test: (2530, 12, 32, 1), (2530, 12, 32, 1)
+2025-12-09 15:47: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-09 15:47: Namespace(num_clients=8, model='TGCRN', dataset='PeMSD7', server_port=50018, server_ip='127.0.0.1', mode='train', data_dir='data/PeMSD7', distance_file='distance.csv', loss_func='mae', debug=False, lr_init=0.003, num_nodes=32, nodes=[15, 16, 17, 18, 19, 20, 26, 27, 28, 29, 30, 31, 32, 36, 37, 59, 61, 63, 95, 99, 102, 132, 133, 142, 202, 219, 220, 221, 222, 223, 224, 225], input_dim=1, time_dim=10, rnn_units=64, output_dim=1, lag=12, horizon=12, num_layers=2, embed_dim=2, cheb_k=1, graph_direction='symm', od_flag=False, time_station=False, period=False, Seq_Dec=False, time_embedding=False, constrative_time=False, num_time=24, batch_size=32, learning_rate=0.001, epochs=2, local_epochs=1, normalizer='std', column_wise=False, val_ratio=0.2, test_ratio=0.2, k=5, all=5, train_number=4, num_runs=1, mae_thresh=None, mape_thresh=0.0, log_step=20, plot=False, log_dir='D:\\code\\python\\Federated_Learning\\CVN\\log\\in12_out12', save_dir='./checkpoints', model_name='tgcrn_model', seed=12, device='cuda', fedavg=True, active_mode='softmax', act_k=2, self_port=22380, exp_mode='FED', divide='metis', mp_num_workers=8, accelerate=True, lr_decay=False, lr_decay_rate=0.3, lr_decay_step='5,20,40,70', early_stop=False, early_stop_patience=15, grad_norm=False, max_grad_norm=5.0, real_value=True, cid=2, logger=<RootLogger root (DEBUG)>, socket=<utils.client_socket.ClientSocket object at 0x000001509AB94D70>)
+2025-12-09 15:47: *****************Model Parameter*****************
+2025-12-09 15:47: node_embeddings torch.Size([32, 2]) True
+2025-12-09 15:47: node_weight torch.Size([2, 2]) True
+2025-12-09 15:47: time_weight torch.Size([10, 10]) True
+2025-12-09 15:47: encoder.gcgru_cells.0.gate.weights_pool torch.Size([2, 1, 65, 128]) True
+2025-12-09 15:47: encoder.gcgru_cells.0.gate.bias_pool torch.Size([2, 128]) True
+2025-12-09 15:47: encoder.gcgru_cells.0.update.weights_pool torch.Size([2, 1, 65, 64]) True
+2025-12-09 15:47: encoder.gcgru_cells.0.update.bias_pool torch.Size([2, 64]) True
+2025-12-09 15:47: encoder.gcgru_cells.1.gate.weights_pool torch.Size([2, 1, 128, 128]) True
+2025-12-09 15:47: encoder.gcgru_cells.1.gate.bias_pool torch.Size([2, 128]) True
+2025-12-09 15:47: encoder.gcgru_cells.1.update.weights_pool torch.Size([2, 1, 128, 64]) True
+2025-12-09 15:47: encoder.gcgru_cells.1.update.bias_pool torch.Size([2, 64]) True
+2025-12-09 15:47: decoder.weight torch.Size([12, 1, 1, 64]) True
+2025-12-09 15:47: decoder.bias torch.Size([12]) True
+2025-12-09 15:47: Total params num: 75828
+2025-12-09 15:47: *****************Finish Parameter****************
+2025-12-09 16:03: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-09 16:03: memory_usage: (0.0, 0.0)
+2025-12-09 16:03: Train: (7589, 12, 32, 1), (7589, 12, 32, 1)
+2025-12-09 16:03: Val: (2530, 12, 32, 1), (2530, 12, 32, 1)
+2025-12-09 16:03: Test: (2530, 12, 32, 1), (2530, 12, 32, 1)
+2025-12-09 16:03: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-09 16:03: Namespace(num_clients=8, model='TGCRN', dataset='PeMSD7', server_port=50018, server_ip='127.0.0.1', mode='train', data_dir='data/PeMSD7', distance_file='distance.csv', loss_func='mae', debug=False, lr_init=0.003, num_nodes=32, nodes=[15, 16, 17, 18, 19, 20, 26, 27, 28, 29, 30, 31, 32, 36, 37, 59, 61, 63, 95, 99, 102, 132, 133, 142, 202, 219, 220, 221, 222, 223, 224, 225], input_dim=1, time_dim=10, rnn_units=64, output_dim=1, lag=12, horizon=12, num_layers=2, embed_dim=2, cheb_k=1, graph_direction='symm', od_flag=False, time_station=False, period=False, Seq_Dec=False, time_embedding=False, constrative_time=False, num_time=24, batch_size=32, learning_rate=0.001, epochs=2, local_epochs=1, normalizer='std', column_wise=False, val_ratio=0.2, test_ratio=0.2, k=5, all=5, train_number=4, num_runs=1, mae_thresh=None, mape_thresh=0.0, log_step=20, plot=False, log_dir='D:\\code\\python\\Federated_Learning\\CVN\\log\\in12_out12', save_dir='./checkpoints', model_name='tgcrn_model', seed=12, device='cuda', fedavg=True, active_mode='softmax', act_k=2, self_port=28784, exp_mode='FED', divide='metis', mp_num_workers=8, accelerate=True, lr_decay=False, lr_decay_rate=0.3, lr_decay_step='5,20,40,70', early_stop=False, early_stop_patience=15, grad_norm=False, max_grad_norm=5.0, real_value=True, cid=2, logger=<RootLogger root (DEBUG)>, socket=<utils.client_socket.ClientSocket object at 0x00000235AFBA2660>)
+2025-12-09 16:03: *****************Model Parameter*****************
+2025-12-09 16:03: node_embeddings torch.Size([32, 2]) True
+2025-12-09 16:03: node_weight torch.Size([2, 2]) True
+2025-12-09 16:03: time_weight torch.Size([10, 10]) True
+2025-12-09 16:03: encoder.gcgru_cells.0.gate.weights_pool torch.Size([2, 1, 65, 128]) True
+2025-12-09 16:03: encoder.gcgru_cells.0.gate.bias_pool torch.Size([2, 128]) True
+2025-12-09 16:03: encoder.gcgru_cells.0.update.weights_pool torch.Size([2, 1, 65, 64]) True
+2025-12-09 16:03: encoder.gcgru_cells.0.update.bias_pool torch.Size([2, 64]) True
+2025-12-09 16:03: encoder.gcgru_cells.1.gate.weights_pool torch.Size([2, 1, 128, 128]) True
+2025-12-09 16:03: encoder.gcgru_cells.1.gate.bias_pool torch.Size([2, 128]) True
+2025-12-09 16:03: encoder.gcgru_cells.1.update.weights_pool torch.Size([2, 1, 128, 64]) True
+2025-12-09 16:03: encoder.gcgru_cells.1.update.bias_pool torch.Size([2, 64]) True
+2025-12-09 16:03: decoder.weight torch.Size([12, 1, 1, 64]) True
+2025-12-09 16:03: decoder.bias torch.Size([12]) True
+2025-12-09 16:03: Total params num: 75828
+2025-12-09 16:03: *****************Finish Parameter****************
+2025-12-09 16:03: Train Epoch 1: 0/237 Loss: 8.490436
+2025-12-09 16:04: Train Epoch 1: 20/237 Loss: 8.020000
+2025-12-09 16:04: Train Epoch 1: 40/237 Loss: 7.436201
+2025-12-09 16:04: Train Epoch 1: 60/237 Loss: 5.496868
+2025-12-09 16:04: Train Epoch 1: 80/237 Loss: 4.652244
+2025-12-09 16:04: Train Epoch 1: 100/237 Loss: 3.872885
+2025-12-09 16:04: Train Epoch 1: 120/237 Loss: 3.782848
+2025-12-09 16:04: Train Epoch 1: 140/237 Loss: 4.395717
+2025-12-09 16:04: Train Epoch 1: 160/237 Loss: 3.302279
+2025-12-09 16:05: Train Epoch 1: 180/237 Loss: 3.007551
+2025-12-09 16:05: Train Epoch 1: 200/237 Loss: 3.909517
+2025-12-09 16:05: Train Epoch 1: 220/237 Loss: 3.197072
+2025-12-09 16:05: **********Train Epoch 1: averaged Loss: 4.752238
+2025-12-09 16:05: **********Val Epoch 1: average Loss: 3.511453
+2025-12-09 16:05: Total training time: 1.8220min, best loss: inf
+2025-12-09 16:05: Saving current model to D:\code\python\Federated_Learning\CVN\log\in12_out12\best_model.pth
+2025-12-09 16:05: Horizon 01, MAE: 8.56, RMSE: 14.65, MAPE: 27.7460%
+2025-12-09 16:05: Horizon 02, MAE: 8.98, RMSE: 15.13, MAPE: 28.8706%
+2025-12-09 16:05: Horizon 03, MAE: 8.54, RMSE: 14.62, MAPE: 27.6631%
+2025-12-09 16:05: Horizon 04, MAE: 8.54, RMSE: 14.63, MAPE: 27.5818%
+2025-12-09 16:05: Horizon 05, MAE: 8.91, RMSE: 15.09, MAPE: 28.5808%
+2025-12-09 16:05: Horizon 06, MAE: 8.59, RMSE: 14.72, MAPE: 27.7972%
+2025-12-09 16:05: Horizon 07, MAE: 8.39, RMSE: 14.22, MAPE: 26.9788%
+2025-12-09 16:05: Horizon 08, MAE: 8.50, RMSE: 14.56, MAPE: 27.5951%
+2025-12-09 16:05: Horizon 09, MAE: 8.51, RMSE: 14.52, MAPE: 27.6176%
+2025-12-09 16:05: Horizon 10, MAE: 8.54, RMSE: 14.65, MAPE: 27.8448%
+2025-12-09 16:05: Horizon 11, MAE: 8.50, RMSE: 14.48, MAPE: 27.6275%
+2025-12-09 16:05: Horizon 12, MAE: 8.82, RMSE: 15.05, MAPE: 28.7558%
+2025-12-09 16:05: Average Horizon, MAE: 8.62, RMSE: 14.70, MAPE: 27.8883%
+2025-12-09 16:05: Train Epoch 1: 0/237 Loss: 9.044307
+2025-12-09 16:06: Train Epoch 1: 20/237 Loss: 5.907206
+2025-12-09 16:06: Train Epoch 1: 40/237 Loss: 5.254970
+2025-12-09 16:06: Train Epoch 1: 60/237 Loss: 4.048014
+2025-12-09 16:06: Train Epoch 1: 80/237 Loss: 4.861409
+2025-12-09 16:06: Train Epoch 1: 100/237 Loss: 3.762905
+2025-12-09 16:06: Train Epoch 1: 120/237 Loss: 3.323230
+2025-12-09 16:06: Train Epoch 1: 140/237 Loss: 4.332705
+2025-12-09 16:06: Train Epoch 1: 160/237 Loss: 3.465235
+2025-12-09 16:07: Train Epoch 1: 180/237 Loss: 3.786377
+2025-12-09 16:07: Train Epoch 1: 200/237 Loss: 3.620905
+2025-12-09 16:07: Train Epoch 1: 220/237 Loss: 3.192349
+2025-12-09 16:07: **********Train Epoch 1: averaged Loss: 4.031855
+2025-12-09 16:07: **********Val Epoch 1: average Loss: 3.535955
+2025-12-09 16:07: Total training time: 3.8492min, best loss: inf
+2025-12-09 16:07: Saving current model to D:\code\python\Federated_Learning\CVN\log\in12_out12\best_model.pth
+2025-12-09 16:07: Horizon 01, MAE: 4.19, RMSE: 6.22, MAPE: 9.8113%
+2025-12-09 16:07: Horizon 02, MAE: 4.42, RMSE: 6.70, MAPE: 10.2172%
+2025-12-09 16:07: Horizon 03, MAE: 4.64, RMSE: 7.18, MAPE: 10.6030%
+2025-12-09 16:07: Horizon 04, MAE: 4.82, RMSE: 7.63, MAPE: 10.9729%
+2025-12-09 16:07: Horizon 05, MAE: 5.01, RMSE: 8.10, MAPE: 11.3888%
+2025-12-09 16:07: Horizon 06, MAE: 5.22, RMSE: 8.56, MAPE: 11.8761%
+2025-12-09 16:07: Horizon 07, MAE: 5.34, RMSE: 8.88, MAPE: 12.1863%
+2025-12-09 16:07: Horizon 08, MAE: 5.49, RMSE: 9.21, MAPE: 12.5965%
+2025-12-09 16:07: Horizon 09, MAE: 5.63, RMSE: 9.52, MAPE: 12.9594%
+2025-12-09 16:07: Horizon 10, MAE: 5.77, RMSE: 9.84, MAPE: 13.3629%
+2025-12-09 16:07: Horizon 11, MAE: 5.94, RMSE: 10.17, MAPE: 13.8330%
+2025-12-09 16:07: Horizon 12, MAE: 6.09, RMSE: 10.48, MAPE: 14.3252%
+2025-12-09 16:07: Average Horizon, MAE: 5.21, RMSE: 8.64, MAPE: 12.0111%
+2025-12-09 17:01: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-09 17:01: Train: (7589, 12, 32, 1), (7589, 12, 32, 1)
+2025-12-09 17:01: Val: (2530, 12, 32, 1), (2530, 12, 32, 1)
+2025-12-09 17:01: Test: (2530, 12, 32, 1), (2530, 12, 32, 1)
+2025-12-09 17:01: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-09 17:01: Namespace(num_clients=8, model='TGCRN', dataset='PeMSD7', server_port=50018, server_ip='127.0.0.1', mode='train', data_dir='data/PeMSD7', distance_file='distance.csv', loss_func='mae', debug=False, lr_init=0.003, num_nodes=32, nodes=[15, 16, 17, 18, 19, 20, 26, 27, 28, 29, 30, 31, 32, 36, 37, 59, 61, 63, 95, 99, 102, 132, 133, 142, 202, 219, 220, 221, 222, 223, 224, 225], input_dim=1, time_dim=10, rnn_units=64, output_dim=1, lag=12, horizon=12, num_layers=2, embed_dim=2, cheb_k=1, graph_direction='symm', od_flag=False, time_station=False, period=False, Seq_Dec=False, time_embedding=False, constrative_time=False, num_time=24, batch_size=64, learning_rate=0.001, epochs=2, local_epochs=1, normalizer='std', column_wise=False, val_ratio=0.2, test_ratio=0.2, k=5, all=5, train_number=4, num_runs=1, mae_thresh=None, mape_thresh=0.0, log_step=20, plot=False, log_dir='D:\\code\\python\\Federated_Learning\\CVN\\log\\in12_out12', save_dir='./checkpoints', model_name='tgcrn_model', seed=12, device='cuda', fedavg=True, active_mode='softmax', act_k=2, self_port=42663, exp_mode='FED', divide='metis', mp_num_workers=8, accelerate=True, lr_decay=False, lr_decay_rate=0.3, lr_decay_step='5,20,40,70', early_stop=False, early_stop_patience=15, grad_norm=False, max_grad_norm=5.0, real_value=True, cid=2, logger=<RootLogger root (DEBUG)>, socket=<utils.client_socket.ClientSocket object at 0x00000193AC36BEF0>)
+2025-12-09 17:01: *****************Model Parameter*****************
+2025-12-09 17:01: node_embeddings torch.Size([32, 2]) True
+2025-12-09 17:01: node_weight torch.Size([2, 2]) True
+2025-12-09 17:01: time_weight torch.Size([10, 10]) True
+2025-12-09 17:01: encoder.gcgru_cells.0.gate.weights_pool torch.Size([2, 1, 65, 128]) True
+2025-12-09 17:01: encoder.gcgru_cells.0.gate.bias_pool torch.Size([2, 128]) True
+2025-12-09 17:01: encoder.gcgru_cells.0.update.weights_pool torch.Size([2, 1, 65, 64]) True
+2025-12-09 17:01: encoder.gcgru_cells.0.update.bias_pool torch.Size([2, 64]) True
+2025-12-09 17:01: encoder.gcgru_cells.1.gate.weights_pool torch.Size([2, 1, 128, 128]) True
+2025-12-09 17:01: encoder.gcgru_cells.1.gate.bias_pool torch.Size([2, 128]) True
+2025-12-09 17:01: encoder.gcgru_cells.1.update.weights_pool torch.Size([2, 1, 128, 64]) True
+2025-12-09 17:01: encoder.gcgru_cells.1.update.bias_pool torch.Size([2, 64]) True
+2025-12-09 17:01: decoder.weight torch.Size([12, 1, 1, 64]) True
+2025-12-09 17:01: decoder.bias torch.Size([12]) True
+2025-12-09 17:01: Total params num: 75828
+2025-12-09 17:01: *****************Finish Parameter****************

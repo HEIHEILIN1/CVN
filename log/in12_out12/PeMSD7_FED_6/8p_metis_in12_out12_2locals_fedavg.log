@@ -1,0 +1,482 @@
+2025-12-10 10:22: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 10:24: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 10:24: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 10:24: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:24: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:25: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 10:25: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 10:25: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:25: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:29: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 10:29: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 10:29: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:29: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:29: *****************Model Parameter*****************
+2025-12-10 10:29: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 10:29: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 10:29: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 10:29: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 10:29: decoder.projection.bias torch.Size([1]) True
+2025-12-10 10:29: Total params num: 297281
+2025-12-10 10:29: *****************Finish Parameter****************
+2025-12-10 10:55: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 10:55: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 10:55: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:55: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:57: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 10:57: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 10:57: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:57: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:58: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 10:58: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 10:58: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 10:58: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:01: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:01: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:01: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:01: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:05: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:05: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:05: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:05: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:06: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:06: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:06: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:06: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:10: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:10: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:10: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:10: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:13: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:13: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:13: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:13: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:16: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:16: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:16: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:16: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:18: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:18: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:18: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:18: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:19: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:19: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:19: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:19: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:21: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:21: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:21: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:21: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:21: *****************Model Parameter*****************
+2025-12-10 11:21: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:21: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:21: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:21: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:21: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:21: Total params num: 297281
+2025-12-10 11:21: *****************Finish Parameter****************
+2025-12-10 11:44: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:44: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:44: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:44: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:44: *****************Model Parameter*****************
+2025-12-10 11:44: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:44: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:44: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:44: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:44: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:44: Total params num: 297281
+2025-12-10 11:44: *****************Finish Parameter****************
+2025-12-10 11:45: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:45: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:45: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:45: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:45: *****************Model Parameter*****************
+2025-12-10 11:45: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:45: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:45: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:45: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:45: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:45: Total params num: 297281
+2025-12-10 11:45: *****************Finish Parameter****************
+2025-12-10 11:47: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:47: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:47: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:47: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:47: *****************Model Parameter*****************
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:47: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:47: Total params num: 297281
+2025-12-10 11:47: *****************Finish Parameter****************
+2025-12-10 11:47: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:47: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:47: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:47: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:47: *****************Model Parameter*****************
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:47: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:47: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:47: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:47: Total params num: 297281
+2025-12-10 11:47: *****************Finish Parameter****************
+2025-12-10 11:48: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:48: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:48: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:48: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:48: *****************Model Parameter*****************
+2025-12-10 11:48: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:48: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:48: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:48: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:48: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:48: Total params num: 297281
+2025-12-10 11:48: *****************Finish Parameter****************
+2025-12-10 11:53: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:53: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:53: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:53: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:53: *****************Model Parameter*****************
+2025-12-10 11:53: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:53: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:53: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:53: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:53: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:53: Total params num: 297281
+2025-12-10 11:53: *****************Finish Parameter****************
+2025-12-10 11:54: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:54: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:54: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:54: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:54: *****************Model Parameter*****************
+2025-12-10 11:54: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:54: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:54: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:54: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:54: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:54: Total params num: 297281
+2025-12-10 11:54: *****************Finish Parameter****************
+2025-12-10 11:57: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:57: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:57: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:57: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:57: *****************Model Parameter*****************
+2025-12-10 11:57: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:57: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:57: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:57: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:57: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:57: Total params num: 297281
+2025-12-10 11:57: *****************Finish Parameter****************
+2025-12-10 11:59: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 11:59: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 11:59: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:59: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 11:59: *****************Model Parameter*****************
+2025-12-10 11:59: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:59: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 11:59: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 11:59: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 11:59: decoder.projection.bias torch.Size([1]) True
+2025-12-10 11:59: Total params num: 297281
+2025-12-10 11:59: *****************Finish Parameter****************
+2025-12-10 12:05: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 12:05: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 12:05: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 12:05: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 12:05: *****************Model Parameter*****************
+2025-12-10 12:05: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:05: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:05: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 12:05: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 12:05: decoder.projection.bias torch.Size([1]) True
+2025-12-10 12:05: Total params num: 297281
+2025-12-10 12:05: *****************Finish Parameter****************
+2025-12-10 12:06: Experiment log path in: D:\code\python\Federated_Learning\CVN\log\in12_out12
+2025-12-10 12:06: Train: (7589, 12, 26, 1), (7589, 12, 26, 1)
+2025-12-10 12:06: Val: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 12:06: Test: (2530, 12, 26, 1), (2530, 12, 26, 1)
+2025-12-10 12:06: *****************Model Parameter*****************
+2025-12-10 12:06: encoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:06: encoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.0.r_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.0.r_conv.bias torch.Size([64]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.0.u_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.0.u_conv.bias torch.Size([64]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.0.c_conv.weight torch.Size([65, 64, 2, 2]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.0.c_conv.bias torch.Size([64]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.1.r_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.1.r_conv.bias torch.Size([64]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.1.u_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.1.u_conv.bias torch.Size([64]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.1.c_conv.weight torch.Size([128, 64, 2, 2]) True
+2025-12-10 12:06: decoder.dcrnn_layer.cells.1.c_conv.bias torch.Size([64]) True
+2025-12-10 12:06: decoder.projection.weight torch.Size([1, 64]) True
+2025-12-10 12:06: decoder.projection.bias torch.Size([1]) True
+2025-12-10 12:06: Total params num: 297281
+2025-12-10 12:06: *****************Finish Parameter****************

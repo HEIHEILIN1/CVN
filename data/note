@@ -1,0 +1,30 @@
+graph_sensor_locations.csv
+内容：
+index,sensor_id,latitude,longitude
+0,773869,34.15497,-118.31829
+
+graph_sensor_locations_bay.csv
+sensor_id,latitude,longitude
+400001,37.364085,-121.901149
+400017,37.253303,-121.945440
+
+distance.csv
+from,to,cost
+73,5,352.6
+
+pems04.npz
+data = np.load('data/PeMSD8/pems08.npz')
+data['data'].shape:(17856, 170, 3) (seq_len,nodes,features)
+
+data.csv
+shape:(12672,229)
+第一列为time，其余228列为0~227节点
+每列为每个节点，每行为每个时间的节点特征值
+
+PeMSD7_M_Station_Info.csv
+,ID,Fwy(告诉公路缩写),Dir(方向),District,Latitude,Longitude
+0,716939,5,S,7,34.041407,-118.218373
+
+sensor_dists.csv
+from,to,cost
+0,0,1.0
